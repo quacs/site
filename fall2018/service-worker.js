@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/fall2018/precache-manifest.d813f3a47e63a714fe735047c374d729.js"
+  "/fall2018/precache-manifest.f108dd05b8c19939cb3d7535e8c3306d.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "QuACS"});
