@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/winter-enrichment2022/precache-manifest.d18fef53cfbeb6fe57cd6fb0bdb06755.js"
+  "/winter-enrichment2022/precache-manifest.0fb5f711a6e8581bf31d487cacdbe060.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "QuACS"});
